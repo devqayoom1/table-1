@@ -1,0 +1,44 @@
+ *{
+    margin: 0;
+    padding: 0;
+}
+
+table, td{
+    font-size: larger;
+    border: 1px solid black;
+    border-collapse: collapse;
+    height: 60px;
+    width:700px;
+    text-align: center;
+    background-color: lightblue;
+    margin: auto;
+    margin-top: 40px;
+    color: gray;
+    background-color: rgba(0, 0, 0, 0.562);
+
+}
+.ab{
+    color: rgba(255, 0, 0, 0.671);
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+    color: rgb(75, 183, 226);
+}
+p{
+    text-align: center;
+    margin-top: 10px;
+    color: red;
+}
+table, th{
+    color: rgb(11, 91, 122)
+}
+td:hover{
+    transition: 1s;
+    transform: scale(1.1);
+    background-color: yellow;
+}
+span{
+    color: rgba(126, 126, 15, 0.452);
+}
